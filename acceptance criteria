@@ -1,0 +1,50 @@
+1. Acceptance Criteria Using Given–When–Then Framework
+
+Acceptance criteria define the conditions that must be satisfied for a user story to be considered complete. The Given–When–Then framework helps describe the expected behaviour of the system.
+User Story 1: User Registration
+
+User Story: As a new user, I want to create an account so that I can access the application.
+
+    Given the user is on the registration page, When the user enters valid details and clicks the Register button, Then a new account should be created successfully.
+    Given the user enters an already registered email address, When the user submits the form, Then the system should display an appropriate error message.
+    Given the user leaves mandatory fields empty, When the user submits the form, Then the system should display validation messages.
+
+User Story 2: User Login
+
+User Story: As a registered user, I want to log in so that I can access my account.
+
+    Given the user has a valid account, When they enter the correct email and password, Then they should be redirected to the dashboard.
+    Given the user enters an incorrect password, When they click Login, Then an error message should be displayed.
+    Given the user leaves the login fields empty, When they click Login, Then the system should ask them to enter the required information.
+
+User Story 3: Password Reset
+
+User Story: As a user, I want to reset my password so that I can regain access to my account.
+
+    Given the user is on the Forgot Password page, When they enter their registered email address, Then the system should send a password reset link.
+    Given the user enters an unregistered email address, When they submit the request, Then the system should display an appropriate response.
+    Given the user opens a valid password reset link, When they enter and confirm a new password, Then the password should be updated successfully.
+
+User Story 4: Product Search
+
+User Story: As a customer, I want to search for products so that I can easily find the items I need.
+
+    Given the customer is on the home page, When they enter a product name in the search bar, Then the system should display relevant products.
+    Given matching products are available, When the customer searches for a product, Then the results should display product names, images, and prices.
+    Given no matching product exists, When the customer searches for it, Then the system should display a "No products found" message.
+
+User Story 5: Add Product to Cart
+
+User Story: As a customer, I want to add products to my shopping cart so that I can purchase them later.
+
+    Given the customer is viewing an available product, When they click the Add to Cart button, Then the product should be added to the shopping cart.
+    Given a product is already in the cart, When the customer adds the same product again, Then the cart quantity should be updated according to the application's rules.
+    Given the product is out of stock, When the customer tries to add it to the cart, Then the system should display an out-of-stock message.
+
+User Story 6: Online Payment
+
+User Story: As a customer, I want to make an online payment so that I can complete my purchase.
+
+    Given the customer has products in the cart, When they proceed to checkout and select a payment method, Then the system should display the payment details.
+    Given the customer enters valid payment information and the payment is approved, When they confirm the payment, Then the order should be placed successfully.
+    Given the payment transaction fails, When the customer attempts to pay, Then the system should display a payment failure message.
